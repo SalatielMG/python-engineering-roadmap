@@ -71,3 +71,9 @@ La combinación que más conviene si tu inglés es básico: base en español, y 
 - Los precios, alumnos y calificaciones son los publicados el día de la revisión. Cambian seguido.
 - El símbolo † marca páginas que no pude leer directamente porque bloquean accesos automáticos. Sus datos vienen de resultados de búsqueda, así que confírmalos antes de pagar.
 - No tomé los cursos. La selección se basa en el temario, la institución, la vigencia y el costo.
+
+## Licencia
+
+Esta guía se publica con la licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes compartirla y adaptarla, incluso con fines comerciales, si das crédito a [SalatielMG](https://github.com/SalatielMG/python-engineering-roadmap), enlazas la licencia e indicas si hiciste cambios.
+
+La licencia cubre solo el texto de esta guía. Los cursos, libros y programas enlazados tienen sus propias condiciones.
